@@ -1,0 +1,17 @@
+# Rust's output directory
+target/
+
+# Local settings
+.soroban/
+.stellar/
+
+# Node.js / Frontend
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+pnpm-debug.log
+.env
+.env.*
+.DS_Store
+
